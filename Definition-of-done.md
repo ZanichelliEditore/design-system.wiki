@@ -1,5 +1,4 @@
-# Definition of done
-
+##  Anatomia del component
 Ogni componente per rispettare la DOD deve prevedere
 
 * una directory separata, che si chiama come il tag html del componente stesso e deve essere inclusa all’interno di una “sezione” della library
