@@ -1,4 +1,5 @@
 ## EDGE 
+
 - Global styles cannot include `shadow-doms` references 
 
 - **Global variables**
