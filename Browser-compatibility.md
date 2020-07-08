@@ -22,11 +22,11 @@ Despite the application of the polyfills suggested by the documentation
 ([https://stenciljs.com/docs/config-extras#appendchildslotfix](https://stenciljs.com/docs/config-extras#appendchildslotfix)) 
 ([https://stenciljs.com/docs/config-extras#clonenodefix](https://stenciljs.com/docs/config-extras#clonenodefix)) a slot won’t be shown if its rendering depends on a condition.
 
-{this.active && (<slot name="content"/>)} 
+`{this.active && (<slot name="content"/>)}`
 
 OR
     
-{this.active ? <slot /> : null}
+`{this.active ? <slot /> : null}`
 
 A workaround has been applied in this case, putting the slot into a div and using css classes to handle the display of the element.
 <div class=class={this.active ? 'visible' : 'hidden'}><slot name="content"/></div>
