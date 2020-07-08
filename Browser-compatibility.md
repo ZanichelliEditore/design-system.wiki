@@ -42,3 +42,4 @@ Edge does not properly handle it and there could be unpredictable behaviours.
 
 
 ## IE 11 
+Not Supported
