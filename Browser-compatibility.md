@@ -31,6 +31,7 @@ A workaround has been applied in this case, putting the slot into a div and usin
 <div class=class={this.active ? 'visible' : 'hidden'}><slot name="content"/></div>
 There is also an open issue on Stencil’s GitHub: [https://github.com/ionic-team/stencil/issues/2257](https://github.com/ionic-team/stencil/issues/2257)
 
+
 - **Return undefined**
 
 If your app has a component that should conditionally return something, avoid as much as possible the use of the return keyword without a value just to exit from a function.
